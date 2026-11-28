@@ -1228,35 +1228,99 @@
   "portal-admin": {
     "en": {
       "Currency_Label": "Currency",
-      "Generate_Offers_Label": "Generate offers"
+      "Generate_Offers_Label": "Generate offers",
+      "Tab_Client_Styles": "Client styles",
+      "Permissions_Label": "Permissions",
+      "No_Access_Title": "No access yet",
+      "No_Access_Description": "Your account has no portal permissions. Ask a colleague who manages users to grant you some.",
+      "Permission_SKU_Label": "Create & edit SKUs",
+      "Permission_SKU_Delete_Label": "Delete SKUs",
+      "Permission_Users_Label": "Manage users",
+      "Permission_Styles_Label": "Client styles"
     },
     "es": {
       "Currency_Label": "Moneda",
-      "Generate_Offers_Label": "Generar ofertas"
+      "Generate_Offers_Label": "Generar ofertas",
+      "Tab_Client_Styles": "Estilos del cliente",
+      "Permissions_Label": "Permisos",
+      "No_Access_Title": "Aún sin acceso",
+      "No_Access_Description": "Su cuenta no tiene permisos en el portal. Pida a un compañero que gestione los usuarios que se los conceda.",
+      "Permission_SKU_Label": "Crear y editar SKU",
+      "Permission_SKU_Delete_Label": "Eliminar SKU",
+      "Permission_Users_Label": "Gestionar usuarios",
+      "Permission_Styles_Label": "Estilos del cliente"
     },
     "it": {
       "Currency_Label": "Valuta",
-      "Generate_Offers_Label": "Genera offerte"
+      "Generate_Offers_Label": "Genera offerte",
+      "Tab_Client_Styles": "Stili del cliente",
+      "Permissions_Label": "Autorizzazioni",
+      "No_Access_Title": "Nessun accesso",
+      "No_Access_Description": "Il tuo account non ha autorizzazioni sul portale. Chiedi a un collega che gestisce gli utenti di concedertele.",
+      "Permission_SKU_Label": "Crea e modifica SKU",
+      "Permission_SKU_Delete_Label": "Elimina SKU",
+      "Permission_Users_Label": "Gestisci utenti",
+      "Permission_Styles_Label": "Stili del cliente"
     },
     "fr": {
       "Currency_Label": "Devise",
-      "Generate_Offers_Label": "Générer des offres"
+      "Generate_Offers_Label": "Générer des offres",
+      "Tab_Client_Styles": "Styles du client",
+      "Permissions_Label": "Autorisations",
+      "No_Access_Title": "Aucun accès pour l'instant",
+      "No_Access_Description": "Votre compte n'a aucune autorisation sur le portail. Demandez à un collègue qui gère les utilisateurs de vous en accorder.",
+      "Permission_SKU_Label": "Créer et modifier des SKU",
+      "Permission_SKU_Delete_Label": "Supprimer des SKU",
+      "Permission_Users_Label": "Gérer les utilisateurs",
+      "Permission_Styles_Label": "Styles du client"
     },
     "de": {
       "Currency_Label": "Währung",
-      "Generate_Offers_Label": "Angebote erstellen"
+      "Generate_Offers_Label": "Angebote erstellen",
+      "Tab_Client_Styles": "Kunden-Styles",
+      "Permissions_Label": "Berechtigungen",
+      "No_Access_Title": "Noch kein Zugriff",
+      "No_Access_Description": "Ihr Konto hat keine Portalberechtigungen. Bitten Sie eine Person, die Benutzer verwaltet, Ihnen welche zu erteilen.",
+      "Permission_SKU_Label": "SKUs anlegen und bearbeiten",
+      "Permission_SKU_Delete_Label": "SKUs löschen",
+      "Permission_Users_Label": "Benutzer verwalten",
+      "Permission_Styles_Label": "Kunden-Styles"
     },
     "nl": {
       "Currency_Label": "Valuta",
-      "Generate_Offers_Label": "Aanbiedingen genereren"
+      "Generate_Offers_Label": "Aanbiedingen genereren",
+      "Tab_Client_Styles": "Klantstijlen",
+      "Permissions_Label": "Rechten",
+      "No_Access_Title": "Nog geen toegang",
+      "No_Access_Description": "Je account heeft geen rechten in het portaal. Vraag een collega die gebruikers beheert om je rechten te geven.",
+      "Permission_SKU_Label": "SKU's aanmaken en bewerken",
+      "Permission_SKU_Delete_Label": "SKU's verwijderen",
+      "Permission_Users_Label": "Gebruikers beheren",
+      "Permission_Styles_Label": "Klantstijlen"
     },
     "tr": {
       "Currency_Label": "Para birimi",
-      "Generate_Offers_Label": "Teklif oluştur"
+      "Generate_Offers_Label": "Teklif oluştur",
+      "Tab_Client_Styles": "Müşteri stilleri",
+      "Permissions_Label": "İzinler",
+      "No_Access_Title": "Henüz erişim yok",
+      "No_Access_Description": "Hesabınızın portal izni yok. Kullanıcıları yöneten bir iş arkadaşınızdan size izin vermesini isteyin.",
+      "Permission_SKU_Label": "SKU oluştur ve düzenle",
+      "Permission_SKU_Delete_Label": "SKU sil",
+      "Permission_Users_Label": "Kullanıcıları yönet",
+      "Permission_Styles_Label": "Müşteri stilleri"
     },
     "pt": {
       "Currency_Label": "Moeda",
-      "Generate_Offers_Label": "Gerar ofertas"
+      "Generate_Offers_Label": "Gerar ofertas",
+      "Tab_Client_Styles": "Estilos do cliente",
+      "Permissions_Label": "Permissões",
+      "No_Access_Title": "Ainda sem acesso",
+      "No_Access_Description": "A sua conta não tem permissões no portal. Peça a um colega que gere os utilizadores para lhas conceder.",
+      "Permission_SKU_Label": "Criar e editar SKU",
+      "Permission_SKU_Delete_Label": "Eliminar SKU",
+      "Permission_Users_Label": "Gerir utilizadores",
+      "Permission_Styles_Label": "Estilos do cliente"
     }
   }
 }
