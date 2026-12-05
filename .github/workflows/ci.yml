@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  self-contained:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Tests that need only this repo
+        run: node --test tests/no-private-keys.test.cjs tests/category-offers.test.cjs
+
+  # Checks that every CMS field the frontend asks for exists in the schema. Needs a
+  # read-only token for ActivlinkDev/frontend in the FRONTEND_READ_TOKEN secret: the default
+  # token cannot read another private repository.
+  frontend-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ActivlinkDev/frontend
+          token: ${{ secrets.FRONTEND_READ_TOKEN }}
+          path: frontend-src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: All tests, against the frontend's default branch
+        env:
+          FRONTEND_ROOT: ${{ github.workspace }}/frontend-src
+        run: node --test tests/*.test.cjs
