@@ -72,7 +72,11 @@
     "Or_pay_by_card": "or pay by card",
     "Email": "Email",
     "Close": "Close",
-    "Monthly_subtotal": "Monthly subtotal"
+    "Monthly_subtotal": "Monthly subtotal",
+    "Due_today": "Due today",
+    "Payment_initial_then_monthly": "Includes your first month. Then {amount} a month from month 2, until you cancel.",
+    "Today_suffix": "today",
+    "Then_monthly_from_month_2_short": "then {amount}/month from month 2"
   },
   "es": {
     "Step_device": "Tu dispositivo",
@@ -147,7 +151,11 @@
     "Or_pay_by_card": "o paga con tarjeta",
     "Email": "Correo electrónico",
     "Close": "Cerrar",
-    "Monthly_subtotal": "Subtotal mensual"
+    "Monthly_subtotal": "Subtotal mensual",
+    "Due_today": "A pagar hoy",
+    "Payment_initial_then_monthly": "Incluye tu primer mes. Después, {amount} al mes a partir del 2.º mes, hasta que canceles.",
+    "Today_suffix": "hoy",
+    "Then_monthly_from_month_2_short": "después {amount}/mes desde el 2.º mes"
   },
   "it": {
     "Step_device": "Il tuo dispositivo",
@@ -222,7 +230,11 @@
     "Or_pay_by_card": "oppure paga con carta",
     "Email": "Email",
     "Close": "Chiudi",
-    "Monthly_subtotal": "Subtotale mensile"
+    "Monthly_subtotal": "Subtotale mensile",
+    "Due_today": "Da pagare oggi",
+    "Payment_initial_then_monthly": "Include il primo mese. Poi {amount} al mese dal 2° mese, fino alla disdetta.",
+    "Today_suffix": "oggi",
+    "Then_monthly_from_month_2_short": "poi {amount}/mese dal 2° mese"
   },
   "fr": {
     "Step_device": "Votre appareil",
@@ -297,7 +309,11 @@
     "Or_pay_by_card": "ou payez par carte",
     "Email": "E-mail",
     "Close": "Fermer",
-    "Monthly_subtotal": "Sous-total mensuel"
+    "Monthly_subtotal": "Sous-total mensuel",
+    "Due_today": "À payer aujourd'hui",
+    "Payment_initial_then_monthly": "Inclut votre premier mois. Puis {amount} par mois à partir du 2e mois, jusqu'à résiliation.",
+    "Today_suffix": "aujourd'hui",
+    "Then_monthly_from_month_2_short": "puis {amount}/mois dès le 2e mois"
   },
   "de": {
     "Step_device": "Ihr Gerät",
@@ -372,7 +388,11 @@
     "Or_pay_by_card": "oder mit Karte bezahlen",
     "Email": "E-Mail",
     "Close": "Schließen",
-    "Monthly_subtotal": "Monatliche Zwischensumme"
+    "Monthly_subtotal": "Monatliche Zwischensumme",
+    "Due_today": "Heute fällig",
+    "Payment_initial_then_monthly": "Enthält Ihren ersten Monat. Danach {amount} pro Monat ab dem 2. Monat, bis Sie kündigen.",
+    "Today_suffix": "heute",
+    "Then_monthly_from_month_2_short": "danach {amount}/Monat ab Monat 2"
   },
   "nl": {
     "Step_device": "Uw apparaat",
@@ -447,7 +467,11 @@
     "Or_pay_by_card": "of betaal met kaart",
     "Email": "E-mail",
     "Close": "Sluiten",
-    "Monthly_subtotal": "Maandelijks subtotaal"
+    "Monthly_subtotal": "Maandelijks subtotaal",
+    "Due_today": "Vandaag te betalen",
+    "Payment_initial_then_monthly": "Inclusief uw eerste maand. Daarna {amount} per maand vanaf maand 2, tot u opzegt.",
+    "Today_suffix": "vandaag",
+    "Then_monthly_from_month_2_short": "daarna {amount}/maand vanaf maand 2"
   },
   "tr": {
     "Step_device": "Cihazınız",
@@ -522,7 +546,11 @@
     "Or_pay_by_card": "veya kartla ödeyin",
     "Email": "E-posta",
     "Close": "Kapat",
-    "Monthly_subtotal": "Aylık ara toplam"
+    "Monthly_subtotal": "Aylık ara toplam",
+    "Due_today": "Bugün ödenecek",
+    "Payment_initial_then_monthly": "İlk ayınız dahildir. Ardından iptal edene kadar 2. aydan itibaren aylık {amount}.",
+    "Today_suffix": "bugün",
+    "Then_monthly_from_month_2_short": "ardından 2. aydan itibaren {amount}/ay"
   },
   "pt": {
     "Step_device": "O seu dispositivo",
@@ -597,6 +625,10 @@
     "Or_pay_by_card": "ou pague com cartão",
     "Email": "E-mail",
     "Close": "Fechar",
-    "Monthly_subtotal": "Subtotal mensal"
+    "Monthly_subtotal": "Subtotal mensal",
+    "Due_today": "A pagar hoje",
+    "Payment_initial_then_monthly": "Inclui o primeiro mês. Depois, {amount} por mês a partir do 2.º mês, até cancelar.",
+    "Today_suffix": "hoje",
+    "Then_monthly_from_month_2_short": "depois {amount}/mês a partir do 2.º mês"
   }
 }
