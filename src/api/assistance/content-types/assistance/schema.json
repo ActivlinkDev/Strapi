@@ -216,6 +216,14 @@
       },
       "type": "string"
     },
+    "Fault_Search_Subheading": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "type": "string"
+    },
     "Fault_Continue": {
       "pluginOptions": {
         "i18n": {

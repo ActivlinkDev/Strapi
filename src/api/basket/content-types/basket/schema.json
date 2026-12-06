@@ -64,6 +64,14 @@
       },
       "type": "string"
     },
+    "Monthly_subtotal": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "type": "string"
+    },
     "Total": {
       "pluginOptions": {
         "i18n": {

@@ -71,7 +71,8 @@
     "Payment_sheet_title": "Payment",
     "Or_pay_by_card": "or pay by card",
     "Email": "Email",
-    "Close": "Close"
+    "Close": "Close",
+    "Monthly_subtotal": "Monthly subtotal"
   },
   "es": {
     "Step_device": "Tu dispositivo",
@@ -145,7 +146,8 @@
     "Payment_sheet_title": "Pago",
     "Or_pay_by_card": "o paga con tarjeta",
     "Email": "Correo electrónico",
-    "Close": "Cerrar"
+    "Close": "Cerrar",
+    "Monthly_subtotal": "Subtotal mensual"
   },
   "it": {
     "Step_device": "Il tuo dispositivo",
@@ -219,7 +221,8 @@
     "Payment_sheet_title": "Pagamento",
     "Or_pay_by_card": "oppure paga con carta",
     "Email": "Email",
-    "Close": "Chiudi"
+    "Close": "Chiudi",
+    "Monthly_subtotal": "Subtotale mensile"
   },
   "fr": {
     "Step_device": "Votre appareil",
@@ -293,7 +296,8 @@
     "Payment_sheet_title": "Paiement",
     "Or_pay_by_card": "ou payez par carte",
     "Email": "E-mail",
-    "Close": "Fermer"
+    "Close": "Fermer",
+    "Monthly_subtotal": "Sous-total mensuel"
   },
   "de": {
     "Step_device": "Ihr Gerät",
@@ -367,7 +371,8 @@
     "Payment_sheet_title": "Zahlung",
     "Or_pay_by_card": "oder mit Karte bezahlen",
     "Email": "E-Mail",
-    "Close": "Schließen"
+    "Close": "Schließen",
+    "Monthly_subtotal": "Monatliche Zwischensumme"
   },
   "nl": {
     "Step_device": "Uw apparaat",
@@ -441,7 +446,8 @@
     "Payment_sheet_title": "Betaling",
     "Or_pay_by_card": "of betaal met kaart",
     "Email": "E-mail",
-    "Close": "Sluiten"
+    "Close": "Sluiten",
+    "Monthly_subtotal": "Maandelijks subtotaal"
   },
   "tr": {
     "Step_device": "Cihazınız",
@@ -515,7 +521,8 @@
     "Payment_sheet_title": "Ödeme",
     "Or_pay_by_card": "veya kartla ödeyin",
     "Email": "E-posta",
-    "Close": "Kapat"
+    "Close": "Kapat",
+    "Monthly_subtotal": "Aylık ara toplam"
   },
   "pt": {
     "Step_device": "O seu dispositivo",
@@ -589,6 +596,7 @@
     "Payment_sheet_title": "Pagamento",
     "Or_pay_by_card": "ou pague com cartão",
     "Email": "E-mail",
-    "Close": "Fechar"
+    "Close": "Fechar",
+    "Monthly_subtotal": "Subtotal mensal"
   }
 }

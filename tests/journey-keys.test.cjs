@@ -17,7 +17,7 @@ const schemaFor = (type) => require(`../src/api/${type}/content-types/${type}/sc
 // and the category damage-examples heading and disclaimer.
 const JOURNEY_KEYS = {
   'shared-ui': ['Progress_Label', 'Step_Find', 'Step_Details', 'Step_Cover', 'Step_Verify', 'Step_Pay',
-    'Step_Device', 'Step_Fault', 'Step_Options', 'Step_Date'],
+    'Step_Device', 'Step_Postcode', 'Step_Fault', 'Step_Options', 'Step_Date'],
   'display-offer': ['Upfront_pricing', 'Examples_Heading', 'Examples_Disclaimer'],
 };
 

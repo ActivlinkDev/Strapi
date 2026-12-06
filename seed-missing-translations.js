@@ -3937,7 +3937,8 @@ const CONTENT = {
       "Step_Device": "Device",
       "Step_Fault": "Fault",
       "Step_Options": "Options",
-      "Step_Date": "Date"
+      "Step_Date": "Date",
+      "Step_Postcode": "Postcode"
     },
     "es": {
       "Scanner_Heading": "Escanear código de barras",
@@ -3964,7 +3965,8 @@ const CONTENT = {
       "Step_Device": "Aparato",
       "Step_Fault": "Avería",
       "Step_Options": "Opciones",
-      "Step_Date": "Fecha"
+      "Step_Date": "Fecha",
+      "Step_Postcode": "Código postal"
     },
     "it": {
       "Scanner_Heading": "Scansiona il codice a barre",
@@ -3991,7 +3993,8 @@ const CONTENT = {
       "Step_Device": "Apparecchio",
       "Step_Fault": "Guasto",
       "Step_Options": "Opzioni",
-      "Step_Date": "Data"
+      "Step_Date": "Data",
+      "Step_Postcode": "CAP"
     },
     "fr": {
       "Scanner_Heading": "Scanner le code-barres",
@@ -4018,7 +4021,8 @@ const CONTENT = {
       "Step_Device": "Appareil",
       "Step_Fault": "Panne",
       "Step_Options": "Options",
-      "Step_Date": "Date"
+      "Step_Date": "Date",
+      "Step_Postcode": "Code postal"
     },
     "de": {
       "Scanner_Heading": "Barcode scannen",
@@ -4045,7 +4049,8 @@ const CONTENT = {
       "Step_Device": "Gerät",
       "Step_Fault": "Fehler",
       "Step_Options": "Optionen",
-      "Step_Date": "Termin"
+      "Step_Date": "Termin",
+      "Step_Postcode": "PLZ"
     },
     "nl": {
       "Scanner_Heading": "Barcode scannen",
@@ -4072,7 +4077,8 @@ const CONTENT = {
       "Step_Device": "Apparaat",
       "Step_Fault": "Storing",
       "Step_Options": "Opties",
-      "Step_Date": "Datum"
+      "Step_Date": "Datum",
+      "Step_Postcode": "Postcode"
     },
     "tr": {
       "Scanner_Heading": "Barkod tara",
@@ -4099,7 +4105,8 @@ const CONTENT = {
       "Step_Device": "Cihaz",
       "Step_Fault": "Arıza",
       "Step_Options": "Seçenekler",
-      "Step_Date": "Tarih"
+      "Step_Date": "Tarih",
+      "Step_Postcode": "Posta kodu"
     },
     "pt": {
       "Scanner_Heading": "Ler código de barras",
@@ -4126,7 +4133,8 @@ const CONTENT = {
       "Step_Device": "Aparelho",
       "Step_Fault": "Avaria",
       "Step_Options": "Opções",
-      "Step_Date": "Data"
+      "Step_Date": "Data",
+      "Step_Postcode": "Código postal"
     }
   },
   "start-page": {
