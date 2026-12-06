@@ -22,7 +22,9 @@
  * {products}, {n} and {device} are substituted by the frontend and are kept
  * byte-identical across every language — do not translate or reorder them.
  *
- * Usage: node seed-missing-translations.js <adminEmail> <adminPassword> [--force] [--only=basket,lookup]
+ * Usage: node seed-missing-translations.js <adminEmail> <adminPassword> [--force] [--dry-run] [--only=basket,lookup]
+ * The email and password may instead come from STRAPI_ADMIN_EMAIL and STRAPI_ADMIN_PASSWORD,
+ * which keeps the password off the command line (used by the "Seed Strapi" workflow).
  */
 
 const http = require('http');
@@ -31,13 +33,15 @@ const https = require('https');
 const BASE_URL = process.env.STRAPI_URL || 'http://localhost:1337';
 const args = process.argv.slice(2);
 const FORCE = args.includes('--force');
+// --dry-run: log in and read every entry, report what would be written, write nothing.
+const DRY_RUN = args.includes('--dry-run');
 const ONLY = (args.find((a) => a.startsWith('--only=')) || '').replace('--only=', '');
 const positional = args.filter((a) => !a.startsWith('--'));
-const EMAIL = positional[0];
-const PASSWORD = positional[1];
+const EMAIL = positional[0] || process.env.STRAPI_ADMIN_EMAIL;
+const PASSWORD = positional[1] || process.env.STRAPI_ADMIN_PASSWORD;
 
 if (!EMAIL || !PASSWORD) {
-  console.error('Usage: node seed-missing-translations.js <adminEmail> <adminPassword> [--force] [--only=a,b]');
+  console.error('Usage: node seed-missing-translations.js <adminEmail> <adminPassword> [--force] [--dry-run] [--only=a,b]  (or set STRAPI_ADMIN_EMAIL and STRAPI_ADMIN_PASSWORD)');
   process.exit(1);
 }
 
@@ -4802,6 +4806,10 @@ async function seedSingleType(singleType, locales, defaultLocale, token) {
     }
 
     const label = translated ? 'translated' : 'English fallback';
+    if (DRY_RUN) {
+      console.log(`[dry run] ${locale.code} — would write ${Object.keys(payload).length} ${label} value(s): ${Object.keys(payload).join(', ')}${skipped.length ? ` (keeping ${skipped.length} existing)` : ''}`);
+      continue;
+    }
     console.log(`Writing ${Object.keys(payload).length} ${label} value(s) to ${locale.code}${skipped.length ? ` (keeping ${skipped.length} existing)` : ''}…`);
 
     // The locale MUST be in the body for writes. Strapi's content-manager
@@ -4850,6 +4858,7 @@ async function main() {
   console.log(`Default locale: ${defaultLocale.code}`);
   console.log(`All locales: ${locales.map((l) => l.code).join(', ')}`);
   if (FORCE) console.log('Running with --force: existing values will be overwritten.');
+  if (DRY_RUN) console.log('Dry run: nothing will be written or published.');
 
   const wanted = ONLY ? ONLY.split(',').map((s) => s.trim()).filter(Boolean) : Object.keys(CONTENT);
   for (const singleType of wanted) {

@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: '20'
       - name: Tests that need only this repo
-        run: node --test tests/no-private-keys.test.cjs tests/category-offers.test.cjs
+        run: node --test tests/no-private-keys.test.cjs tests/category-offers.test.cjs tests/seed-dry-run.test.cjs
 
   # Checks that every CMS field the frontend asks for exists in the schema. Needs a
   # read-only token for ActivlinkDev/frontend in the FRONTEND_READ_TOKEN secret: the default

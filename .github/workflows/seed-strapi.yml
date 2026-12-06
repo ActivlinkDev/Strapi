@@ -1,0 +1,56 @@
+name: Seed Strapi translations
+
+# Run by hand from the Actions tab. Logs in to the CMS admin with the
+# STRAPI_ADMIN_EMAIL and STRAPI_ADMIN_PASSWORD repository secrets and fills in
+# only the labels that are empty. Run with "dry-run" first: it reads every entry
+# and lists what it would write, and writes nothing. Back up the CMS database
+# before a "write" run. There is deliberately no --force option here.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: dry-run lists what would change; write saves and publishes it
+        type: choice
+        options: [dry-run, write]
+        default: dry-run
+      only:
+        description: Optional comma-separated single types, e.g. basket,assistance (blank = all)
+        type: string
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seed-strapi
+  cancel-in-progress: false
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Seed
+        env:
+          STRAPI_URL: ${{ vars.STRAPI_URL || 'https://cms.activlink.io' }}
+          STRAPI_ADMIN_EMAIL: ${{ secrets.STRAPI_ADMIN_EMAIL }}
+          STRAPI_ADMIN_PASSWORD: ${{ secrets.STRAPI_ADMIN_PASSWORD }}
+          MODE: ${{ inputs.mode }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ -z "$STRAPI_ADMIN_EMAIL" ] || [ -z "$STRAPI_ADMIN_PASSWORD" ]; then
+            echo "Set the STRAPI_ADMIN_EMAIL and STRAPI_ADMIN_PASSWORD repository secrets first." >&2
+            exit 1
+          fi
+          args=()
+          [ "$MODE" = "dry-run" ] && args+=(--dry-run)
+          if [ -n "$ONLY" ]; then
+            case "$ONLY" in *[!a-z0-9,-]*) echo "only: use lowercase names separated by commas" >&2; exit 1;; esac
+            args+=("--only=$ONLY")
+          fi
+          node seed-missing-translations.js "${args[@]}"
