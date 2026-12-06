@@ -216,6 +216,14 @@
       },
       "type": "string"
     },
+    "Step_Postcode": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "type": "string"
+    },
     "Date_Done": {
       "pluginOptions": {
         "i18n": {

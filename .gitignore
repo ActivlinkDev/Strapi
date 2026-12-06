@@ -112,3 +112,10 @@ exports
 *.cache
 build
 .strapi-updater.json
+
+# SSH keys must never be committed
+key
+key.pub
+*.pem
+id_rsa*
+id_ed25519*

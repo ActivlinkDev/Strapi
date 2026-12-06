@@ -64,6 +64,14 @@
       },
       "type": "string"
     },
+    "Monthly_subtotal": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "type": "string"
+    },
     "Total": {
       "pluginOptions": {
         "i18n": {
@@ -697,6 +705,38 @@
       "type": "string"
     },
     "Close": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "type": "string"
+    },
+    "Due_today": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "type": "string"
+    },
+    "Payment_initial_then_monthly": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "type": "string"
+    },
+    "Today_suffix": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "type": "string"
+    },
+    "Then_monthly_from_month_2_short": {
       "pluginOptions": {
         "i18n": {
           "localized": true
