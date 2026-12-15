@@ -4800,6 +4800,16 @@ for (const [language, values] of Object.entries(require('./content/basket-transl
   CONTENT.basket[language] = { ...CONTENT.basket[language], ...values };
 }
 
+// Data protection notice and marketing preference copy on the validate-customer page. These
+// keys live in seed-validate-customer.js too, but this script is the one the "Seed Strapi"
+// workflow runs, so without them every non-English locale stayed empty and the page fell back
+// to English.
+for (const [singleType, byLanguage] of Object.entries(require('./content/validate-customer-consent.json'))) {
+  for (const [language, values] of Object.entries(byLanguage)) {
+    CONTENT[singleType][language] = { ...CONTENT[singleType][language], ...values };
+  }
+}
+
 // Labels the frontend reads but no earlier seed covered, including the three
 // single types behind the repair journey and the quote page.
 for (const [singleType, byLanguage] of Object.entries(require('./content/frontend-labels.json'))) {
